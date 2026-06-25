@@ -1,0 +1,6 @@
+{
+  "name": "MediTrust",
+  "description": "A modern clean website for MediTrust hospital featuring department details, doctor profiles, real Firebase-integrated patient authentication, secure appointment scheduling backed by Firestore database, and an EHR patient portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
